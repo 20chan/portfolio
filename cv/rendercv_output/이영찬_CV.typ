@@ -464,8 +464,8 @@
 
 
 #one-col-entry(
-  content: [시니어 백엔드 엔지니어이자, 인프라\/웹\/게임\/자동화 풀스택을 겸합니다.
-사람들이 사용하는 제품을 만드는 것이 좋으며, 업무에서는 협업의 효율성을 높이는 데에 큰 가치를 둡니다.
+  content: [시니어 백엔드 엔지니어이자, 인프라\/웹\/게임\/devrel 풀스택을 겸합니다.
+팀이 중요한 일에 집중할 수 있게 기술적인 문제의 해결과 업무 효율을 올리는 신뢰받는 엔지니어로써 2018년부터 다양하고 깊은 경험을 쌓고 있습니다.
 ]
 )
 #v(design-entries-vertical-space-between-entries)
@@ -481,7 +481,7 @@
 
 #two-col-entry(
   left-content: [
-    #strong[5minlab], 시니어 백엔드 엔지니어
+    #strong[5minlab], 시니어 백엔드 엔지니어, 팀 테크 리드
   ],
   right-content: [
     2025/01 – present
@@ -489,7 +489,9 @@
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([AWS Gamelift SPOT + ON\_DEMAND 최적화로 월 40\%의 데디 서버 비용 절감],[게임 인증 우회, 인게임 RPC authority 취약점 발견 및 패치],[Google Firestore 기반 서버리스 개발 파이프라인 구축, 서버 없이 게임 개발 기간을 3개월 이상 단축],[닌텐도 스위치, Xbox, PS4 콘솔 포팅 과정에서 NPLN 멀티플레이 및 매치메이킹, 크로스 세이브 모듈 개발],)
+    #two-col(left-column-width: design-highlights-summary-left-margin, right-column-width: 1fr, left-content: [], right-content: [#v(design-highlights-top-margin);#align(left, [딩컴 투게더 팀 테크 리드])], column-gutter: 0cm)
+
+#v(-design-text-leading)  #v(design-highlights-top-margin);#highlights([MMORPG용 틱베이스 스탠드얼론 RPC 데디 서버 프레임워크 개발],[grafana stack, 클라이언트 커스텀 로그 덤프 업로드 시스템 등의 인하우스 observability 파이프라인 구축],[인하우스 incremental 빌드 배포 시스템 구축: #link("https://github.com/5minlab/velopack")[5minlab\/velopack]],[인하우스 커스텀 github action ci 시스템 구축],[라이브 서비스의 게임 인증 우회, 인게임 RPC authority 취약점 발견 및 패치],[닌텐도 스위치, Xbox, PS4 콘솔 포팅 과정에서 NPLN 멀티플레이 및 매치메이킹, 크로스 세이브 모듈 개발],)
   ],
 )
 
@@ -551,17 +553,17 @@
 #v(design-entries-vertical-space-between-entries)
 #two-col-entry(
   left-content: [
-    #link("https://legeno.gg/")[#strong[legeno.gg]] 
+    #strong[homelab] 
   ],
   right-content: [
-    2024/09
+    2019/10 – present
   ],
 )
 #one-col-entry(
   content: [
-    #two-col(left-column-width: design-highlights-summary-left-margin, right-column-width: 1fr, left-content: [], right-content: [#v(design-highlights-top-margin);#align(left, [실시간 게임 토너먼트 대진표 생성\/진행 플랫폼])], column-gutter: 0cm)
+    #two-col(left-column-width: design-highlights-summary-left-margin, right-column-width: 1fr, left-content: [], right-content: [#v(design-highlights-top-margin);#align(left, [리눅스 홈 서버에서 여러 라이브 서비스들을 운영 및 개발])], column-gutter: 0cm)
 
-#v(-design-text-leading)  #v(design-highlights-top-margin);#highlights([discord authentication, 웹소켓 실시간 동기화를 sqlite를 사용한 풀스택 서버 nextjs로 개발],[4회 이상 토너먼트 대회에 기용, 방송용 위젯과 커뮤니티에서 사용됨],[오픈소스로 공개 \(#link("https://github.com/20chan/legeno.gg")[github]\)],)
+#v(-design-text-leading)  #v(design-highlights-top-margin);#highlights([#link("https://0chan.dev")[0chan.dev], #link("https://blog.0chan.dev")[blog.0chan.dev], #link("https://github.com/20chan/legeno.gg")[legeno.gg] 등의 퍼블릭\/프라이빗 서비스 운영],[nginx, caddy, oidc provider, grafana, exporters, concourse ci, langfuse, umami, immich, ntfy 등의 인프라와 서비스 구축, 유지보수],)
   ],
 )
 
